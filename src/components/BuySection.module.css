@@ -1,0 +1,27 @@
+.buyButton {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  padding: 18px 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  background: var(--color-accent);
+  border: none;
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition),
+    background var(--transition);
+  box-shadow: 0 4px 14px rgba(0, 113, 227, 0.35);
+}
+
+.buyButton:hover {
+  transform: scale(1.04);
+  background: var(--color-accent-hover);
+  box-shadow: 0 6px 20px rgba(0, 113, 227, 0.45);
+}
+
+.buyButton:active {
+  transform: scale(0.97);
+}

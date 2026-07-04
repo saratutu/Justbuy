@@ -1,0 +1,81 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.backLink {
+  align-self: flex-start;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  margin-bottom: 24px;
+  transition: opacity var(--transition);
+}
+
+.backLink:hover {
+  opacity: 0.7;
+}
+
+.imageWrapper {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-border);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 24px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+/* ── Not Found ── */
+
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.notFoundIcon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.notFound h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.notFoundText {
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+  max-width: 320px;
+}
